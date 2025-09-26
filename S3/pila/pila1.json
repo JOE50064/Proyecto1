@@ -1,0 +1,9 @@
+[
+    {
+        "ResourceType": "AWS::S3::Bucket",
+        "LogicalResourceId": "S3Bucket",
+        "ResourceIdentifier": {
+             "BucketName": "proyecto1-guestbook-andres"
+        }
+    }
+]

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Proyecto 1 — Guestbook</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<main>
+<h1>Guestbook Serverless</h1>
+<form id="f">
+<input id="name" placeholder="Tu nombre (opcional)" maxlength="50"/>
+<textarea id="text" placeholder="Escribe un mensaje" required></textarea>
+<button>Enviar</button>
+</form>
+<section id="list"></section>
+</main>
+<script>
+window.API_BASE = 'https://he60gyso6l.execute-api.us-east-2.amazonaws.com/dev';
+</script>
+<script src="app.js"></script>
+</body>
+</html>
